@@ -31,10 +31,10 @@ def send_email(message):
     host = "smtp.gmail.com"
     port = 465
 
-    user_name = "your_email@example.com"
-    password = os.getenv("PASSWORD")
+    user_name = os.getenv("EMAIL_USER")
+    password = os.getenv("EMAIL_PASSWORD")
 
-    receiver = "your_email@example.com"
+    receiver = os.getenv("EMAIL_RECEIVER", user_name)
 
     message = f"""\
     Subject: New event was found!
