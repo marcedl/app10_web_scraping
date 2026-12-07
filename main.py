@@ -6,7 +6,7 @@ import time
 import sqlite3
 
 
-data = r"C:\Users\leona\OneDrive\Escritorio\Python Mega Course Build 20 Apps\app10_web_scraping\data.txt"
+data = "data.txt"
 
 URL = "https://programmer100.pythonanywhere.com/tours/"
 HEADERS = {
